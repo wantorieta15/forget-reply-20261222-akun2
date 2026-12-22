@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """Write one standalone excuse for forgetting to reply.
 
-The joke is built like a tiny confession: an exact read time, six days
-spent rehearsing a casual lie 47 times, and a final twist where the lie
-itself becomes the thing that needs apologizing for.
+The joke is built like a tiny confession with real stakes: Mom's urgent
+message read at an exact time, six days spent rehearsing a casual lie
+47 times instead of calling back, and a final twist where explaining
+the delay has become the emergency itself.
 """
 
 import os
 
 
 ENTRY = (
-    "I read it at 9:04 Tuesday, spent 6 days rehearsing "
-    "'sorry, just saw this' 47 times for the perfect moment, "
-    "until the lie needed its own apology."
+    "I read Mom's 'call me, it's urgent' at 9:04 Tuesday, spent 6 days "
+    "rehearsing 'sorry, just saw this' 47 times, until explaining the "
+    "delay became the emergency."
 )
 
 

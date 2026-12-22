@@ -6,18 +6,19 @@
 
 ## The entry
 
-> I read it at 9:04 Tuesday, spent 6 days rehearsing 'sorry, just saw this' 47 times for the perfect moment, until the lie needed its own apology.
+> I read Mom's 'call me, it's urgent' at 9:04 Tuesday, spent 6 days rehearsing 'sorry, just saw this' 47 times, until explaining the delay became the emergency.
 
 ## Why it works
 
-The excuse starts as a confession instead of a cover story: the exact
-read time (9:04 Tuesday) proves the message was never missed. Then the
-delay escalates absurdly — six days and 47 rehearsals of one casual
-little lie, all spent waiting for a "perfect moment" that never comes.
-The punchline lands in the final clause: the rehearsed lie has grown so
-big that it now needs an apology of its own, separate from the late
-reply itself. One sentence, 144 characters, and it can drop straight
-into any message thread.
+The excuse starts as a confession instead of a cover story, and the
+stakes are immediate: the ignored message is Mom saying "call me, it's
+urgent," and the exact read time (9:04 Tuesday) proves it was never
+missed. Then the delay escalates absurdly — six days and 47 rehearsals
+of one casual little lie, all spent avoiding a single phone call. The
+punchline lands in the final clause and echoes her word back: the
+original emergency no longer matters, because explaining the delay has
+become the emergency. One sentence, 158 characters, and it can drop
+straight into any message thread.
 
 ## How to run
 
